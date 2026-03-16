@@ -1,4 +1,11 @@
 welcome to GitHub collaboration project
 this repository demonstrates GitHub features
 
+<<<<<<< HEAD
 this line is added in the main branch
+=======
+this line is added in feature1 branch
+>>>>>>> feature1
+
+
+this line is modified 
